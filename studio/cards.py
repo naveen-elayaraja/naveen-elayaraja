@@ -12,7 +12,7 @@ def doc(W,H,title,css,body,defs=''):
     defs+=''.join(GL[0].defs); GL[0]=Glyphs('t')
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img"><title>{title}</title><style>{css}{RM}</style><defs>{defs}</defs>{body}</svg>'
 # ---------------- intro: the wall goes on under the gif, a passing light shows its bricks ----------------
-STATEMENT='I build robots, and the apps and servers behind them.'
+STATEMENT='I bring AI to life, and businesses online.'
 def brickwall(W,H,bw=58,bh=21):
     d='';y=0;r=0
     while y<=H:
@@ -32,9 +32,9 @@ def intro(W,H,size,lines,x,y0,lh,sub,subsize,sy,sublh,dur):
     css=f'.lamp{{transform:translateX({_n(W*.3)}px);animation:lamp {dur}s cubic-bezier(.45,.05,.55,.95) infinite}}@keyframes lamp{{0%{{transform:translateX({_n(-W*.45)}px)}}62%,100%{{transform:translateX({_n(W*1.45)}px)}}}}'
     defs='<radialGradient id="beam"><stop stop-color="#F6C678" stop-opacity=".34"/><stop offset=".45" stop-color="#E88D23" stop-opacity=".16"/><stop offset="1" stop-color="#E88D23" stop-opacity="0"/></radialGradient>'
     return doc(W,H,STATEMENT+' '+' '.join(sub),css,o,defs)
-SUB='Computer science student at IIT Madras × VIT, in Chennai.'
-def intro_desktop(): return intro(846,190,42,['I build robots, and the apps','and servers behind them.'],40,68,52,[SUB],18,159,24,11)
-def intro_phone(): return intro(320,208,26,['I build robots,','and the apps and','servers behind them.'],20,45,35,['Computer science student at','IIT Madras × VIT, in Chennai.'],15.5,157,23,8)
+SUB='Computer science student at IIT Madras × VIT.'
+def intro_desktop(): return intro(846,196,47,['I bring AI to life,','and businesses online.'],40,72,57,[SUB],18,166,24,11)
+def intro_phone(): return intro(320,172,25,['I bring AI to life,','and businesses online.'],20,45,35,['Computer science student at','IIT Madras × VIT.'],15.5,121,23,8)
 # ---------------- buttons ----------------
 def button(label,kind):
     W,H=150,46; f,t,d=(AMBER,INK,'#B9681A') if kind=='mail' else (DENIM,CREAM,'#273A50')
@@ -70,7 +70,7 @@ def mochi():
       '.open{animation:open 9s step-end infinite}@keyframes open{0%{opacity:1}38%{opacity:0}58%{opacity:1}}.joy{animation:joy 9s step-end infinite}@keyframes joy{0%{opacity:0}38%{opacity:1}58%{opacity:0}}'
       '.sp{opacity:0;animation:sp 9s linear infinite}.p2{animation-delay:.14s}@keyframes sp{0%,38%{opacity:0}40%{opacity:1}43%{opacity:.15}46%{opacity:1}49%{opacity:.15}52%{opacity:1}57%{opacity:0}100%{opacity:0}}'
       '.st{animation:st 3.200s ease-in-out infinite}.s2{animation-delay:-1.500s}@keyframes st{0%{transform:translateY(5px);opacity:0}40%{opacity:1}100%{transform:translateY(-8px);opacity:0}}')
-    return card('MOCHI','In development','A desk robot with a face and a voice. It talks with you, and reacts when you tilt or shake it.','ESP32-S3, C++, its own voice server',art,css)
+    return card('MOCHI','In development','An AI companion that feels alive. It talks with you, and reacts when you tilt or shake it.','ESP32-S3, C++, its own voice server',art,css)
 def trolley():
     F=DENIM
     art=rect(0,160,CW,40,'#26374A')+rect(0,158.900,CW,2.200,INK)
