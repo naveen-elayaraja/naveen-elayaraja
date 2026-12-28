@@ -1,128 +1,45 @@
-<!--
-  Naveen Karthikeyan E | GitHub Profile README
-  Profile README repository: naveen-elayaraja/naveen-elayaraja
--->
+<!-- Naveen Karthikeyan | GitHub profile. The pictures in assets/ are drawn by the code in studio/. -->
 
-<div align="center">
-
+<p align="center">
 <img src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/sleepy-smoker.gif?v=1" alt="Standing cartoon developer holding a laptop and cigarette, taking two puffs as messages appear, with eight rats running across the floor" width="100%" />
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=naveen-elayaraja&style=for-the-badge&color=238636&label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/naveen-elayaraja?style=for-the-badge&logo=github&label=FOLLOWERS&color=238636" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/naveen-elayaraja/naveen-elayaraja?style=for-the-badge&logo=github&label=PROFILE+REPO+STARS&color=238636" alt="Repository stars" />
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/intro-phone.svg?v=1"><img align="top" width="100%" src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/intro.svg?v=1" alt="I build robots, and the apps and servers behind them. Computer science student at IIT Madras × VIT, in Chennai."></picture>
 </p>
 
-**Computer Science student · Developer · Open-source enthusiast**
+<p>
+<a href="mailto:naveenkarthikeyaneelayaraja@gmail.com"><img width="150" src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/email.svg?v=1" alt="Email me"></a>
+<a href="https://www.linkedin.com/in/naveenkarthikeyanelayaraja"><img width="150" src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/linkedin.svg?v=1" alt="LinkedIn"></a>
+</p>
 
-**IIT-M x VIT**
+## What I do
 
-[![GitHub](https://img.shields.io/badge/GitHub-naveen--elayaraja-181717?style=for-the-badge&logo=github)](https://github.com/naveen-elayaraja)
-[![Email](https://img.shields.io/badge/Email-Let's%20build%20something-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naveenkarthikeyaneelayaraja@gmail.com)
+- **Robots:** ESP32 and Arduino in C++, with displays, motion sensors and servos. OpenCV for eyes.
+- **Apps:** websites and web apps in React, Next.js and plain JavaScript, for phones and laptops alike.
+- **Servers:** APIs in Python with FastAPI, and Cloudflare Workers, on PostgreSQL, SQLite or MongoDB.
 
-</div>
+## What I've built
 
----
+<p align="center">
+<img width="420" src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/mochi.svg?v=1" alt="MOCHI, in development. A desk robot with a face and a voice. It talks with you, and reacts when you tilt or shake it. ESP32-S3, C++, its own voice server.">
+<a href="https://github.com/naveen-elayaraja/Nk-real-estate"><img width="420" src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/nk-real-estate.webp?v=1" alt="NK Real Estate, live. A website for a land business in Tamil Nadu. Every land is a 3D model that turns. JavaScript, Cloudflare Workers, Blender."></a>
+<a href="https://github.com/naveen-elayaraja/Smart-Basket---Backend"><img width="420" src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/trolley.svg?v=1" alt="Smart Trolley, prototype. A supermarket trolley that opens its own lid, weighs what goes in and keeps the bill. ESP32, FastAPI, PostgreSQL, Next.js."></a>
+<a href="https://github.com/naveen-elayaraja/ELEVATE-X"><img width="420" src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/elevate-x.svg?v=1" alt="ELEVATE-X, prototype. Turns a camera view into a 2.5D map, with fine detail close by and less detail far away. Python, OpenCV, YOLO, depth estimation."></a>
+</p>
 
-## `$ whoami`
+Visit [NK Real Estate](https://nk-real-estate.nklands.workers.dev), or read the code: [NK Real Estate](https://github.com/naveen-elayaraja/Nk-real-estate), Smart Trolley [backend](https://github.com/naveen-elayaraja/Smart-Basket---Backend) and [web app](https://github.com/naveen-elayaraja/Smart-basket-Frontend), [ELEVATE-X](https://github.com/naveen-elayaraja/ELEVATE-X).
 
-**Open source enthusiast**
+## Tools I work with
 
-## 🌱 Open-source contributions
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/tools-phone.svg?v=1"><img align="top" width="100%" src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/tools.svg?v=1" alt="An apartment block at night with one tool in every lit window: Python, Java, C, C++, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind CSS, Node.js, FastAPI, Postman, PostgreSQL, SQLite, MongoDB, Raspberry Pi, Arduino, ESP32, OpenCV, CoppeliaSim, Linux, Ubuntu, macOS, Git, GitHub and VS Code."></picture>
 
-<div align="center">
+## Open source
 
-| Project | Contribution | Status |
-|---|---|---|
-| [eYantra Task 3A](https://github.com/naveen-elayaraja/eYantra-Task-3A/pull/1) | Final Task 3B implementation | Merged |
-| [Universal Media Server](https://github.com/UniversalMediaServer/UniversalMediaServer/pull/6475) | Fixed Arabic language flag mapping and added a regression test | Merged |
-| [OWASP ZAP](https://github.com/zaproxy/zaproxy/pull/9558) | Corrected alert options label casing | Merged |
+<p align="center">
+<a href="https://github.com/UniversalMediaServer/UniversalMediaServer/pull/6475"><img width="420" src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/pr-ums.svg?v=1" alt="Universal Media Server, pull request 6475, merged. Arabic had the flag of Argentina. Now it has Saudi Arabia's, and a test keeps it that way."></a>
+<a href="https://github.com/zaproxy/zaproxy/pull/9558"><img width="420" src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/pr-zap.svg?v=1" alt="OWASP ZAP, pull request 9558, merged. Reworded an option in the Alerts settings, so it reads as a proper sentence."></a>
+</p>
 
-</div>
+## Let's build something worth staying up for
 
-## 🧰 My favorite tools and technologies
+Have an idea, a problem or a robot in mind? [Send me an email](mailto:naveenkarthikeyaneelayaraja@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/naveenkarthikeyanelayaraja). As the man in the picture says, I may be slow to reply.
 
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="12.5%"><img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" /><br/>Python</td>
-<td align="center" width="12.5%"><img src="https://skillicons.dev/icons?i=java&theme=dark" height="48" /><br/>Java</td>
-<td align="center" width="12.5%"><img src="https://skillicons.dev/icons?i=c&theme=dark" height="48" /><br/>C</td>
-<td align="center" width="12.5%"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="48" /><br/>C++</td>
-<td align="center" width="12.5%"><img src="https://skillicons.dev/icons?i=javascript&theme=dark" height="48" /><br/>JavaScript</td>
-<td align="center" width="12.5%"><img src="https://skillicons.dev/icons?i=typescript&theme=dark" height="48" /><br/>TypeScript</td>
-<td align="center" width="12.5%"><img src="https://skillicons.dev/icons?i=html&theme=dark" height="48" /><br/>HTML</td>
-<td align="center" width="12.5%"><img src="https://skillicons.dev/icons?i=css&theme=dark" height="48" /><br/>CSS</td>
-</tr>
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=react&theme=dark" height="48" /><br/>React</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" height="48" /><br/>Next.js</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="48" /><br/>Tailwind CSS</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="48" /><br/>Node.js</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" height="48" /><br/>FastAPI</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="48" /><br/>PostgreSQL</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" height="48" /><br/>SQLite</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="48" /><br/>MongoDB</td>
-</tr>
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=raspberrypi&theme=dark" height="48" /><br/>Raspberry Pi</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=arduino&theme=dark" height="48" /><br/>Arduino</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" height="48" /><br/>OpenCV</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=linux&theme=dark" height="48" /><br/>Linux</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="48" /><br/>Git</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="48" /><br/>GitHub</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="48" /><br/>VS Code</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=postman&theme=dark" height="48" /><br/>Postman</td>
-</tr>
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=apple&theme=dark" height="48" /><br/>Apple</td>
-<td align="center"><img src="https://img.shields.io/badge/🤖-CoppeliaSim-20232A?style=for-the-badge" height="48" /><br/>CoppeliaSim</td>
-<td align="center"><img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" height="48" /><br/>Ubuntu</td>
-<td></td><td></td><td></td><td></td><td></td>
-</tr>
-</table>
-
-</div>
-
-## 📊 GitHub stats & activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/main/assets/github-dashboard.svg" width="100%" alt="Animated GitHub activity dashboard in GitHub dark and green theme" />
-<img src="assets/github-stats.svg" alt="GitHub profile statistics including repositories, followers, stars, forks and pull requests" />
-<img src="assets/top-languages.svg" alt="Most used languages across public original repositories" />
-
-<img src="https://streak-stats.demolab.com?user=naveen-elayaraja&theme=github-dark&hide_border=true" alt="GitHub contribution streak" />
-
-<img src="assets/activity-graph.svg" alt="GitHub activity graph" />
-
-<sub>Profile metrics and language cards refresh automatically every 6 hours. The activity chart reflects recent public GitHub events, not the complete contribution calendar.</sub>
-
-</div>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/naveen-elayaraja/naveen-elayaraja/output/github-contribution-grid-snake.svg" alt="Red snake eating the GitHub contribution graph" />
-
-**This snake survives on my late-night commits.**
-
-</div>
-
-## ☕ Let's build something worth staying up for
-
-<div align="center">
-
-### Have an idea, a problem to solve, or an open-source project to build?
-
-**Let's turn late-night conversations into real-world projects.**
-
-<a href="mailto:naveenkarthikeyaneelayaraja@gmail.com">
-  <img src="https://img.shields.io/badge/Reach%20me-naveenkarthikeyaneelayaraja%40gmail.com-22c55e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Naveen" />
-</a>
-
-<br/><br/>
-
-
-
-</div>
+<sub>naveenkarthikeyaneelayaraja@gmail.com</sub>
