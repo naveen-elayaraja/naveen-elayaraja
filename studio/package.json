@@ -1,0 +1,13 @@
+{
+  "name": "profile-studio",
+  "private": true,
+  "description": "Icons, letters and the file shrinker used to draw the profile pictures",
+  "dependencies": {
+    "@fontsource-variable/recursive": "6.0.1",
+    "@iconify-json/logos": "1.2.21",
+    "@iconify-json/simple-icons": "1.2.108",
+    "@iconify-json/skill-icons": "1.2.4",
+    "devicon": "2.18.0",
+    "svgo": "4.1.0"
+  }
+}
